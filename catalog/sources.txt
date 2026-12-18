@@ -11,3 +11,4 @@ https://github.com/chriopter/psp-tuxracer
 https://github.com/chriopter/psp-cathedral
 https://github.com/chriopter/pspkit-usbnet
 https://github.com/liquidtrains/psp-kodi-remote
+https://github.com/Solomag/psp-debug-bridge
